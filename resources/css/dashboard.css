@@ -1,0 +1,29 @@
+body {
+    padding-top: 56px; /* Adjust for fixed navbar height */
+}
+
+#sidebar {
+    position: fixed;
+    top: 56px; /* Navbar height */
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+    padding: 0;
+    box-shadow: inset -1px 0 0 rgba(0, 0, 0, 0.1);
+}
+
+main {
+    padding-top: 20px;
+}
+
+@media (max-width: 767.98px) {
+    .sidebar {
+        top: 0;
+        height: 100vh;
+        position: fixed;
+        z-index: 1030;
+    }
+    main {
+        margin-left: 0 !important;
+    }
+}

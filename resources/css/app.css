@@ -1,0 +1,25 @@
+/*
+|-------------------------------------------------------------------------------
+| Gaya Kustom Aplikasi (Custom Application Styles)
+|-------------------------------------------------------------------------------
+| File ini hanya berisi Vanilla CSS (CSS standar).
+| Semua aturan @tailwind, @layer, atau @source yang bermasalah sudah dihapus.
+|
+*/
+
+/* * Perbaikan untuk font family kustom Anda (berdasarkan kode sebelumnya).
+ * Ini akan diterapkan ke seluruh elemen body.
+ */
+body {
+    font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+}
+
+/* * Di bawah ini adalah tempat Anda bisa menambahkan
+ * semua gaya CSS kustom lainnya untuk aplikasi Anda.
+ */
+
+/* body {
+    background-color: #f4f4f4;
+} */
